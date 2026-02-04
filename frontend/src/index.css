@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+}
+
+.enterprise-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.confidence-high {
+  border-left: 4px solid #10b981;
+}
+
+.confidence-medium {
+  border-left: 4px solid #f59e0b;
+}
+
+.confidence-low {
+  border-left: 4px solid #ef4444;
+}
+
+.bounding-box {
+  border: 2px solid #3b82f6;
+  background-color: rgba(59, 130, 246, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.bounding-box:hover {
+  border-color: #2563eb;
+  background-color: rgba(59, 130, 246, 0.2);
+}
+
+.bounding-box.active {
+  border-color: #dc2626;
+  background-color: rgba(220, 38, 38, 0.2);
+}
+
+.document-viewer {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.form-panel {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.agent-message {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
